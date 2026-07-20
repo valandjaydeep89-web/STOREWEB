@@ -1,0 +1,4 @@
+/* style.css
+   Linked to index.html now as per Day 11 requirement.
+   Actual styling (colors, layout, black & yellow theme) will be added
+   on the next day's task. */

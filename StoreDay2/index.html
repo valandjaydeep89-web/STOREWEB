@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StoreHub - Best Products, Best Prices</title>
+
+  <!-- Fonts used by the style system (heading + body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="navbar">
+    <nav class="navbar-inner">
+      <div class="logo">Store<span>Hub</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#offers">Deals</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="nav-icons">
+        <input type="search" id="searchInput" class="search-input" placeholder="Search products...">
+        <button id="cartBtn" class="cart-link">
+          Cart <span id="cartCount" class="cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= HERO / BANNER ================= -->
+  <section id="hero" class="hero">
+    <div class="hero-text">
+      <h1>Best Products, Best Prices</h1>
+      <p>Discover amazing products at unbeatable prices.</p>
+      <a href="#products" class="btn btn-primary">Shop Now</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1496579538151-212636d0b01c?w=800&auto=format&fit=crop&q=60" alt="Featured product banner" class="hero-img">
+  </section>
+
+  <!-- ================= CATEGORIES ================= -->
+  <section id="categories" class="section">
+    <h2 class="section-title">Shop by Category</h2>
+    <div class="category-list">
+      <div class="category-card">Shoes</div>
+      <div class="category-card">Laptops</div>
+      <div class="category-card">T-Shirts</div>
+      <div class="category-card">Earphones</div>
+      <div class="category-card">TVs</div>
+      <div class="category-card">Watches</div>
+      <div class="category-card">Bags</div>
+      <div class="category-card">Accessories</div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCTS ================= -->
+  <section id="products" class="section">
+    <h2 class="section-title">Our Products</h2>
+
+    <div class="product-grid" id="productGrid">
+
+      <!-- Product 1 -->
+      <div class="product-card"
+           data-id="p1"
+           data-name="Velocity Runner Sneakers"
+           data-price="2499"
+           data-desc="Lightweight running shoes, sizes 6-11."
+           data-img="https://images.unsplash.com/photo-1496579538151-212636d0b01c?w=500&auto=format&fit=crop&q=60">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1496579538151-212636d0b01c?w=500&auto=format&fit=crop&q=60" alt="Running Shoes">
+        </div>
+        <h3 class="product-name">Velocity Runner Sneakers</h3>
+        <p class="product-desc">Lightweight running shoes, sizes 6-11.</p>
+        <p class="price">Rs. 2499</p>
+        <div class="card-actions">
+          <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+          <button class="btn btn-secondary view-details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card"
+           data-id="p2"
+           data-name="AeroBook Pro 15"
+           data-price="54999"
+           data-desc="15.6&quot; FHD, 16GB RAM, 512GB SSD."
+           data-img="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=500&auto=format&fit=crop&q=60">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=500&auto=format&fit=crop&q=60" alt="Laptop">
+        </div>
+        <h3 class="product-name">AeroBook Pro 15</h3>
+        <p class="product-desc">15.6" FHD, 16GB RAM, 512GB SSD.</p>
+        <p class="price">Rs. 54999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+          <button class="btn btn-secondary view-details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card"
+           data-id="p3"
+           data-name="Essential Crew Tee"
+           data-price="499"
+           data-desc="100% cotton, everyday fit."
+           data-img="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=500&auto=format&fit=crop&q=60">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=500&auto=format&fit=crop&q=60" alt="T-Shirt">
+        </div>
+        <h3 class="product-name">Essential Crew Tee</h3>
+        <p class="product-desc">100% cotton, everyday fit.</p>
+        <p class="price">Rs. 499</p>
+        <div class="card-actions">
+          <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+          <button class="btn btn-secondary view-details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card"
+           data-id="p4"
+           data-name="PulseBuds Wireless"
+           data-price="1299"
+           data-desc="Bluetooth 5.3, 30-hour battery."
+           data-img="https://images.unsplash.com/photo-1572569979132-b4f10c9ec185?w=500&auto=format&fit=crop&q=60">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1572569979132-b4f10c9ec185?w=500&auto=format&fit=crop&q=60" alt="Earphones">
+        </div>
+        <h3 class="product-name">PulseBuds Wireless</h3>
+        <p class="product-desc">Bluetooth 5.3, 30-hour battery.</p>
+        <p class="price">Rs. 1299</p>
+        <div class="card-actions">
+          <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+          <button class="btn btn-secondary view-details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card"
+           data-id="p5"
+           data-name="UltraView 55&quot; 4K Smart TV"
+           data-price="42999"
+           data-desc="4K UHD, HDR10, voice remote included."
+           data-img="https://images.unsplash.com/photo-1717295248494-937c3a5655b1?w=500&auto=format&fit=crop&q=60">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1717295248494-937c3a5655b1?w=500&auto=format&fit=crop&q=60" alt="Smart TV">
+        </div>
+        <h3 class="product-name">UltraView 55" 4K Smart TV</h3>
+        <p class="product-desc">4K UHD, HDR10, voice remote included.</p>
+        <p class="price">Rs. 42999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+          <button class="btn btn-secondary view-details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card"
+           data-id="p6"
+           data-name="PulseFit Smart Watch"
+           data-price="3999"
+           data-desc="Heart-rate tracking, 7-day battery life."
+           data-img="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=60">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=60" alt="Smart Watch">
+        </div>
+        <h3 class="product-name">PulseFit Smart Watch</h3>
+        <p class="product-desc">Heart-rate tracking, 7-day battery life.</p>
+        <p class="price">Rs. 3999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+          <button class="btn btn-secondary view-details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product-card"
+           data-id="p7"
+           data-name="TrailPack Urban Backpack"
+           data-price="1899"
+           data-desc="Water-resistant, fits 15&quot; laptops."
+           data-img="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&auto=format&fit=crop&q=60">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&auto=format&fit=crop&q=60" alt="Backpack">
+        </div>
+        <h3 class="product-name">TrailPack Urban Backpack</h3>
+        <p class="product-desc">Water-resistant, fits 15" laptops.</p>
+        <p class="price">Rs. 1899</p>
+        <div class="card-actions">
+          <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+          <button class="btn btn-secondary view-details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card"
+           data-id="p8"
+           data-name="Horizon UV Sunglasses"
+           data-price="899"
+           data-desc="Polarized lenses, UV400 protection."
+           data-img="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500&auto=format&fit=crop&q=60">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500&auto=format&fit=crop&q=60" alt="Sunglasses">
+        </div>
+        <h3 class="product-name">Horizon UV Sunglasses</h3>
+        <p class="product-desc">Polarized lenses, UV400 protection.</p>
+        <p class="price">Rs. 899</p>
+        <div class="card-actions">
+          <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+          <button class="btn btn-secondary view-details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Product 9 -->
+      <div class="product-card"
+           data-id="p9"
+           data-name="TypeMaster Mechanical Keyboard"
+           data-price="3499"
+           data-desc="RGB backlit, hot-swappable switches."
+           data-img="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500&auto=format&fit=crop&q=60">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500&auto=format&fit=crop&q=60" alt="Mechanical Keyboard">
+        </div>
+        <h3 class="product-name">TypeMaster Mechanical Keyboard</h3>
+        <p class="product-desc">RGB backlit, hot-swappable switches.</p>
+        <p class="price">Rs. 3499</p>
+        <div class="card-actions">
+          <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+          <button class="btn btn-secondary view-details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Product 10 -->
+      <div class="product-card"
+           data-id="p10"
+           data-name="Momentum Trail Sneakers"
+           data-price="2799"
+           data-desc="Cushioned sole, breathable mesh upper."
+           data-img="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop&q=60">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop&q=60" alt="Sports Shoes">
+        </div>
+        <h3 class="product-name">Momentum Trail Sneakers</h3>
+        <p class="product-desc">Cushioned sole, breathable mesh upper.</p>
+        <p class="price">Rs. 2799</p>
+        <div class="card-actions">
+          <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+          <button class="btn btn-secondary view-details-btn">View Details</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= OFFERS / HIGHLIGHTS ================= -->
+  <section id="offers" class="offers">
+    <div class="offer">Free Shipping - On orders over Rs. 999</div>
+    <div class="offer">Secure Payment - 100% protected</div>
+    <div class="offer">Easy Returns - 30-day window</div>
+    <div class="offer">24/7 Support - We're here to help</div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <h2 class="section-title">About StoreHub</h2>
+    <p>StoreHub is a one-stop online store for footwear, tech and everyday essentials, priced to be fair.</p>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="footer-links">
+      <a href="#products">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+    </div>
+    <div class="footer-contact">
+      <p>Email: valandjaydeep89@gmail.com</p>
+      <p>Phone: +91 9016678466</p>
+    </div>
+    <p>&copy; 2026 StoreHub. All rights reserved.</p>
+  </footer>
+
+  <!-- ================= CART DRAWER ================= -->
+  <div id="cartOverlay" class="overlay"></div>
+
+  <aside id="cartDrawer" class="cart-drawer">
+    <div class="drawer-header">
+      <h3>Your Cart</h3>
+      <button id="closeCartBtn" class="icon-btn" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div id="cartItemsWrap" class="cart-items-wrap">
+      <p id="emptyCartMsg" class="empty-msg">Your cart is empty. Go add something nice!</p>
+      <div id="cartItems"></div>
+    </div>
+
+    <div class="drawer-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span id="cartTotal">Rs. 0</span>
+      </div>
+      <button id="checkoutBtn" class="btn btn-primary btn-block" disabled>Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ================= CHECKOUT MODAL ================= -->
+  <div id="checkoutOverlay" class="overlay"></div>
+
+  <div id="checkoutModal" class="modal">
+    <div class="modal-inner">
+      <button id="closeCheckoutBtn" class="icon-btn modal-close" aria-label="Close checkout">&times;</button>
+      <h3 class="modal-title">Delivery Details</h3>
+      <p class="modal-sub">Fill your details, then send the order straight to us.</p>
+
+      <form id="checkoutForm">
+        <div class="form-group">
+          <label for="custName">Full Name</label>
+          <input type="text" id="custName" required placeholder="e.g. Jaydeep Valand">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="custPhone">Phone Number</label>
+            <input type="tel" id="custPhone" required placeholder="10-digit mobile number" pattern="[0-9]{10}">
+          </div>
+          <div class="form-group">
+            <label for="custEmail">Email (optional)</label>
+            <input type="email" id="custEmail" placeholder="you@example.com">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="custAddress">Delivery Address</label>
+          <textarea id="custAddress" required placeholder="House no., street, area"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="custCity">City</label>
+            <input type="text" id="custCity" required placeholder="City">
+          </div>
+          <div class="form-group">
+            <label for="custPincode">Pincode</label>
+            <input type="text" id="custPincode" required placeholder="6-digit pincode" pattern="[0-9]{6}">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="custNote">Order Note (optional)</label>
+          <textarea id="custNote" placeholder="Any special instructions?"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Review Order</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= ORDER CONFIRMATION MODAL ================= -->
+  <div id="confirmOverlay" class="overlay"></div>
+
+  <div id="confirmModal" class="modal">
+    <div class="modal-inner">
+      <button id="closeConfirmBtn" class="icon-btn modal-close" aria-label="Close">&times;</button>
+      <h3 class="modal-title">Order Summary</h3>
+      <p class="modal-sub">Send this order to StoreHub using WhatsApp or Email. We'll confirm and get it packed!</p>
+
+      <div id="orderSummary" class="order-summary"></div>
+
+      <div class="send-actions">
+        <a id="sendWhatsAppBtn" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M17.6 6.3A8.7 8.7 0 0 0 12 4a8.8 8.8 0 0 0-7.6 13.2L3 21l3.9-1.3A8.8 8.8 0 0 0 12 20.5 8.8 8.8 0 0 0 20.8 12 8.7 8.7 0 0 0 17.6 6.3zm-5.6 13a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.3.7.7-2.2-.2-.3A7.4 7.4 0 1 1 19.1 12 7.4 7.4 0 0 1 12 19.3zm4-5.5c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.1-.5.7-.6.8-.2.1-.4 0a6 6 0 0 1-1.8-1.1 6.7 6.7 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.3-.4.2-.3v-.3c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.4a.9.9 0 0 0-.6.3 2.6 2.6 0 0 0-.8 1.9 4.6 4.6 0 0 0 1 2.4 10.4 10.4 0 0 0 4 3.5c.6.2 1 .4 1.4.5a3.3 3.3 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 1.9 1.9 0 0 0 .1-1.1c-.1-.1-.2-.2-.4-.3z"/>
+          </svg>
+          Send via WhatsApp
+        </a>
+        <a id="sendEmailBtn" href="#" class="btn btn-secondary">
+          Send via Email
+        </a>
+      </div>
+
+      <button id="newOrderBtn" class="btn btn-block btn-ghost">Start a New Order</button>
+    </div>
+  </div>
+
+  <!-- ================= PRODUCT DETAILS MODAL ================= -->
+  <div id="detailsOverlay" class="overlay"></div>
+
+  <div id="detailsModal" class="modal">
+    <div class="modal-inner">
+      <button id="closeDetailsBtn" class="icon-btn modal-close" aria-label="Close">&times;</button>
+      <div class="details-body">
+        <img id="detailsImg" src="" alt="" class="details-img">
+        <div class="details-info">
+          <h3 id="detailsName"></h3>
+          <p id="detailsDesc" class="product-desc"></p>
+          <p id="detailsPrice" class="price"></p>
+          <button id="detailsAddBtn" class="btn btn-primary btn-block">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST ================= -->
+  <div id="toast" class="toast"></div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>

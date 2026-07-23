@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StoreHub - Best Products, Best Prices</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="navbar">
+    <nav class="navbar-inner">
+      <div class="logo">Store<span>Hub</span></div>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#deals">Deals</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="nav-icons">
+        <input type="search" class="search-input" placeholder="Search products...">
+        <button class="cart-btn" id="open-cart-btn">Cart (<span id="cart-count">0</span>)</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= HERO / BANNER ================= -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Best Products, Best Prices</h1>
+      <p>Discover amazing products at unbeatable prices.</p>
+      <a href="#products" class="btn btn-primary">Shop Now</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1496579538151-212636d0b01c?w=800&auto=format&fit=crop&q=60" alt="Featured product banner" class="hero-img">
+  </section>
+
+  <!-- ================= CATEGORIES ================= -->
+  <section id="categories" class="section">
+    <h2 class="section-title">Shop by Category</h2>
+    <div class="category-list">
+      <a href="#cat-electronics" class="category-card reveal">Electronics</a>
+      <a href="#cat-shoes" class="category-card reveal">Shoes</a>
+      <a href="#cat-gaming" class="category-card reveal">Gaming</a>
+      <a href="#cat-tshirts" class="category-card reveal">T-Shirts</a>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCTS ================= -->
+  <section id="products" class="section">
+    <h2 class="section-title">Our Products</h2>
+
+    <h3 id="cat-electronics" class="category-heading">Electronics</h3>
+    <div class="product-grid">
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-new">New</span>
+          <img src="https://images.unsplash.com/photo-1634403665481-74948d815f03?w=500&auto=format&fit=crop&q=60" alt="iPhone 15 Pro Max">
+        </div>
+        <h3 class="product-name">Apple Phone</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.5</span><span class="rating-count">(42)</span></div>
+        <p class="product-desc">6.7" Super Retina XDR, A17 Pro chip, titanium build.</p>
+        <p class="price">Rs. 149900</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="iPhone 15 Pro Max" data-price="149900">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="iPhone 15 Pro Max" data-price="149900">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-bestseller">Bestseller</span>
+          <img src="https://images.unsplash.com/photo-1592890288564-76628a30a657?w=500&auto=format&fit=crop&q=60" alt="Samsung Galaxy S24 Ultra">
+        </div>
+        <h3 class="product-name">Stepson Phone</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.2</span><span class="rating-count">(59)</span></div>
+        <p class="product-desc">6.8" QHD+ AMOLED, 200MP camera, S Pen included.</p>
+        <p class="price">Rs. 129999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Samsung Galaxy S24 Ultra" data-price="129999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Samsung Galaxy S24 Ultra" data-price="129999">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-sale">Sale</span>
+          <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=500&auto=format&fit=crop&q=60" alt="Apple AirPods">
+        </div>
+        <h3 class="product-name">AirPods (3rd Gen)</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.7</span><span class="rating-count">(76)</span></div>
+        <p class="product-desc">Spatial audio, sweat and water resistant.</p>
+        <p class="price">Rs. 19900 <span class="old-price">Rs. 23482</span> <span class="discount-tag">-15%</span></p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Apple AirPods (3rd Gen)" data-price="19900">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Apple AirPods (3rd Gen)" data-price="19900">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop&q=60" alt="Nothing Phone 2">
+        </div>
+        <h3 class="product-name">Something Phone (2)</h3>
+        <div class="rating"><span class="stars">★★★✬☆</span><span class="rating-value">3.9</span><span class="rating-count">(93)</span></div>
+        <p class="product-desc">Glyph interface, Snapdragon 8+ Gen 1, 120Hz display.</p>
+        <p class="price">Rs. 39999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Nothing Phone 2" data-price="39999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Nothing Phone 2" data-price="39999">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-trending">Trending</span>
+          <img src="https://images.unsplash.com/photo-1598965402089-897ce52e8355?w=500&auto=format&fit=crop&q=60" alt="OnePlus Nord CE 2 Lite">
+        </div>
+        <h3 class="product-name">Doble Plus</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.8</span><span class="rating-count">(110)</span></div>
+        <p class="product-desc">5G ready, 108MP camera, 33W fast charging.</p>
+        <p class="price">Rs. 17999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="OnePlus Nord CE 2 Lite 5G" data-price="17999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="OnePlus Nord CE 2 Lite 5G" data-price="17999">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1640936343842-268f9d87e764?w=500&auto=format&fit=crop&q=60" alt="Samsung Galaxy Z Fold5">
+        </div>
+        <h3 class="product-name">Stepson Z dual</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.0</span><span class="rating-count">(127)</span></div>
+        <p class="product-desc">7.6" foldable display, flex mode multitasking.</p>
+        <p class="price">Rs. 154999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Samsung Galaxy Z Fold5" data-price="154999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Samsung Galaxy Z Fold5" data-price="154999">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-limited">Limited Stock</span>
+          <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=500&auto=format&fit=crop&q=60" alt="Mechanical Keyboard">
+        </div>
+        <h3 class="product-name">WireLink Mechanical Keyboard</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.6</span><span class="rating-count">(144)</span></div>
+        <p class="product-desc">Tactile blue switches, spill-resistant design.</p>
+        <p class="price">Rs. 2499</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="WireLink Mechanical Keyboard" data-price="2499">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="WireLink Mechanical Keyboard" data-price="2499">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&auto=format&fit=crop&q=60" alt="Over-Ear Headphones">
+        </div>
+        <h3 class="product-name">BassPro Over-Ear Headphones</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.3</span><span class="rating-count">(161)</span></div>
+        <p class="product-desc">Deep bass, cushioned ear cups, 20-hr battery.</p>
+        <p class="price">Rs. 2999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="BassPro Over-Ear Headphones" data-price="2999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="BassPro Over-Ear Headphones" data-price="2999">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-new">New</span>
+          <img src="https://images.unsplash.com/photo-1668649176554-3ad841a780d0?w=500&auto=format&fit=crop&q=60" alt="Wireless Mouse">
+        </div>
+        <h3 class="product-name">ClickPro Burds</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.1</span><span class="rating-count">(178)</span></div>
+        <p class="product-desc">Ergonomic design, silent clicks, 1600 DPI.</p>
+        <p class="price">Rs. 799</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="ClickPro Wireless Mouse" data-price="799">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="ClickPro Wireless Mouse" data-price="799">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+    <h3 id="cat-shoes" class="category-heading">Shoes</h3>
+    <div class="product-grid">
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-bestseller">Bestseller</span>
+          <img src="https://images.unsplash.com/photo-1603787081207-362bcef7c144?w=500&auto=format&fit=crop&q=60" alt="Running Shoes">
+        </div>
+        <h3 class="product-name">Stride Max Running Shoes</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.9</span><span class="rating-count">(195)</span></div>
+        <p class="product-desc">Breathable mesh, cushioned sole for daily runs.</p>
+        <p class="price">Rs. 3299</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Stride Max Running Shoes" data-price="3299">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Stride Max Running Shoes" data-price="3299">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-sale">Sale</span>
+          <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500&auto=format&fit=crop&q=60" alt="Classic Sneakers">
+        </div>
+        <h3 class="product-name">Air Court Classic Sneakers</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.5</span><span class="rating-count">(212)</span></div>
+        <p class="product-desc">Retro basketball styling, durable rubber outsole.</p>
+        <p class="price">Rs. 4499 <span class="old-price">Rs. 5308</span> <span class="discount-tag">-15%</span></p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Air Court Classic Sneakers" data-price="4499">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Air Court Classic Sneakers" data-price="4499">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=500&auto=format&fit=crop&q=60" alt="Casual Sneakers">
+        </div>
+        <h3 class="product-name">Urban Flex Casual Sneakers</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.2</span><span class="rating-count">(229)</span></div>
+        <p class="product-desc">Lightweight everyday sneakers, slip-on comfort.</p>
+        <p class="price">Rs. 2799</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Urban Flex Casual Sneakers" data-price="2799">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Urban Flex Casual Sneakers" data-price="2799">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-trending">Trending</span>
+          <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500&auto=format&fit=crop&q=60" alt="Everyday Trainers">
+        </div>
+        <h3 class="product-name">CloudStep Everyday Trainers</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.7</span><span class="rating-count">(246)</span></div>
+        <p class="product-desc">Memory foam insole, all-day walking comfort.</p>
+        <p class="price">Rs. 3599</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="CloudStep Everyday Trainers" data-price="3599">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="CloudStep Everyday Trainers" data-price="3599">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1618677831708-0e7fda3148b4?w=500&auto=format&fit=crop&q=60" alt="High-Top Sneakers">
+        </div>
+        <h3 class="product-name">Retro Jump High-Tops</h3>
+        <div class="rating"><span class="stars">★★★✬☆</span><span class="rating-value">3.9</span><span class="rating-count">(263)</span></div>
+        <p class="product-desc">Bold colourway, padded ankle collar.</p>
+        <p class="price">Rs. 3999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Retro Jump High-Tops" data-price="3999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Retro Jump High-Tops" data-price="3999">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+    <h3 id="cat-gaming" class="category-heading">Gaming</h3>
+    <div class="product-grid">
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-limited">Limited Stock</span>
+          <img src="https://images.unsplash.com/photo-1752262526779-bd65a9b83c25?w=500&auto=format&fit=crop&q=60" alt="PlayStation 5">
+        </div>
+        <h3 class="product-name">Sony PlayStation 5</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.8</span><span class="rating-count">(280)</span></div>
+        <p class="product-desc">Ultra-high speed SSD, ray tracing, 4K gaming.</p>
+        <p class="price">Rs. 54999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Sony PlayStation 5" data-price="54999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Sony PlayStation 5" data-price="54999">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1621259182978-fbf93132d53d?w=500&auto=format&fit=crop&q=60" alt="Xbox Series X">
+        </div>
+        <h3 class="product-name">Xbox Series X</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.0</span><span class="rating-count">(297)</span></div>
+        <p class="product-desc">4K gaming at up to 120fps, Quick Resume.</p>
+        <p class="price">Rs. 52999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Xbox Series X" data-price="52999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Xbox Series X" data-price="52999">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-new">New</span>
+          <img src="https://images.unsplash.com/photo-1655560378428-7605bda51749?w=500&auto=format&fit=crop&q=60" alt="Wireless Controller Black">
+        </div>
+        <h3 class="product-name">ProGrip Burds (Black)</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.6</span><span class="rating-count">(314)</span></div>
+        <p class="product-desc">20-hr battery life.</p>
+        <p class="price">Rs. 4499</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="ProGrip Wireless Controller (Black)" data-price="4499">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="ProGrip Wireless Controller (Black)" data-price="4499">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-bestseller">Bestseller</span>
+          <img src="https://images.unsplash.com/photo-1604846887565-640d2f52d564?w=500&auto=format&fit=crop&q=60" alt="Wireless Controller White">
+        </div>
+        <h3 class="product-name">ProGrip Wireless Controller (White)</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.3</span><span class="rating-count">(331)</span></div>
+        <p class="product-desc">Textured grips, low-latency 2.4GHz connection.</p>
+        <p class="price">Rs. 4499</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="ProGrip Wireless Controller (White)" data-price="4499">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="ProGrip Wireless Controller (White)" data-price="4499">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-sale">Sale</span>
+          <img src="https://images.unsplash.com/photo-1635987391914-cb84b567e68f?w=500&auto=format&fit=crop&q=60" alt="RGB Gaming Keyboard">
+        </div>
+        <h3 class="product-name">StrikeForce RGB Gaming Keyboard</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.1</span><span class="rating-count">(348)</span></div>
+        <p class="product-desc">Hot-swappable switches, per-key RGB lighting.</p>
+        <p class="price">Rs. 3999 <span class="old-price">Rs. 4718</span> <span class="discount-tag">-15%</span></p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="StrikeForce RGB Gaming Keyboard" data-price="3999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="StrikeForce RGB Gaming Keyboard" data-price="3999">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1668649176554-3ad841a780d0?w=500&auto=format&fit=crop&q=60" alt="Gaming Mouse">
+        </div>
+        <h3 class="product-name">StrikeForce Gaming Burds</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.9</span><span class="rating-count">(365)</span></div>
+        <p class="product-desc">16000 DPI sensor, 6 programmable sensors.</p>
+        <p class="price">Rs. 1999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="StrikeForce Gaming Mouse" data-price="1999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="StrikeForce Gaming Mouse" data-price="1999">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-trending">Trending</span>
+          <img src="https://images.unsplash.com/photo-1598900863662-da1c3e6dd9d9?w=500&auto=format&fit=crop&q=60" alt="Gaming Headset">
+        </div>
+        <h3 class="product-name">BattleSound Gaming Burds</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.5</span><span class="rating-count">(382)</span></div>
+        <p class="product-desc">7.1 surround sound, noise-cancelling mic.</p>
+        <p class="price">Rs. 2999</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="BattleSound Gaming Headset" data-price="2999">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="BattleSound Gaming Headset" data-price="2999">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+    <h3 id="cat-tshirts" class="category-heading">T-Shirts</h3>
+    <p class="subcategory-label">Everyday Basics</p>
+    <div class="product-grid">
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1651761179569-4ba2aa054997?w=500&auto=format&fit=crop&q=60" alt="White Crew Tee">
+        </div>
+        <h3 class="product-name">Classic White Crew Tee</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.2</span><span class="rating-count">(399)</span></div>
+        <p class="product-desc">100% cotton, regular fit, everyday essential.</p>
+        <p class="price">Rs. 499</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Classic White Crew Tee" data-price="499">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Classic White Crew Tee" data-price="499">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-limited">Limited Stock</span>
+          <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=500&auto=format&fit=crop&q=60" alt="Blue Basic Tee">
+        </div>
+        <h3 class="product-name">Ocean Blue Basic Tee</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.7</span><span class="rating-count">(416)</span></div>
+        <p class="product-desc">Soft cotton blend, breathable everyday wear.</p>
+        <p class="price">Rs. 549</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Ocean Blue Basic Tee" data-price="549">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Ocean Blue Basic Tee" data-price="549">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1610502778270-c5c6f4c7d575?w=500&auto=format&fit=crop&q=60" alt="Black Essential Tee">
+        </div>
+        <h3 class="product-name">Midnight Black Essential Tee</h3>
+        <div class="rating"><span class="stars">★★★✬☆</span><span class="rating-value">3.9</span><span class="rating-count">(433)</span></div>
+        <p class="product-desc">Classic crew neck, fade-resistant fabric.</p>
+        <p class="price">Rs. 499</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Midnight Black Essential Tee" data-price="499">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Midnight Black Essential Tee" data-price="499">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-new">New</span>
+          <img src="https://images.unsplash.com/photo-1618677603286-0ec56cb6e1b5?w=500&auto=format&fit=crop&q=60" alt="White Cotton Tee">
+        </div>
+        <h3 class="product-name">Pure White Cotton Tee</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.8</span><span class="rating-count">(450)</span></div>
+        <p class="product-desc">Premium combed cotton, tag-free comfort.</p>
+        <p class="price">Rs. 529</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Pure White Cotton Tee" data-price="529">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Pure White Cotton Tee" data-price="529">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-bestseller">Bestseller</span>
+          <img src="https://images.unsplash.com/photo-1622445275463-afa2ab738c34?w=500&auto=format&fit=crop&q=60" alt="Grey Crew Tee">
+        </div>
+        <h3 class="product-name">Everyday Grey Crew Tee</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.0</span><span class="rating-count">(467)</span></div>
+        <p class="product-desc">Relaxed fit, pre-shrunk cotton fabric.</p>
+        <p class="price">Rs. 499</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Everyday Grey Crew Tee" data-price="499">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Everyday Grey Crew Tee" data-price="499">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="subcategory-label">Oversized Anime Collection</p>
+    <div class="product-grid">
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-sale">Sale</span>
+          <img src="https://images.unsplash.com/photo-1678872844677-d650b788709b?w=500&auto=format&fit=crop&q=60" alt="Anime Graphic Oversized Tee">
+        </div>
+        <h3 class="product-name">Shonen Warrior Oversized Tee</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.6</span><span class="rating-count">(484)</span></div>
+        <p class="product-desc">Oversized fit, bold streetwear graphic print.</p>
+        <p class="price">Rs. 899 <span class="old-price">Rs. 1060</span> <span class="discount-tag">-15%</span></p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Shonen Warrior Oversized Tee" data-price="899">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Shonen Warrior Oversized Tee" data-price="899">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1593726891090-b4c6bc09c819?w=500&auto=format&fit=crop&q=60" alt="Anime Print Oversized Tee">
+        </div>
+        <h3 class="product-name">Sakura Blossom Oversized Tee</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.3</span><span class="rating-count">(501)</span></div>
+        <p class="product-desc">Drop-shoulder oversized fit, soft cotton print.</p>
+        <p class="price">Rs. 899</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Sakura Blossom Oversized Tee" data-price="899">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Sakura Blossom Oversized Tee" data-price="899">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-trending">Trending</span>
+          <img src="https://images.unsplash.com/photo-1604508230015-5a54faf1fa56?w=500&auto=format&fit=crop&q=60" alt="Dark Print Oversized Tee">
+        </div>
+        <h3 class="product-name">Dark Hero Oversized Tee</h3>
+        <div class="rating"><span class="stars">★★★★☆</span><span class="rating-value">4.1</span><span class="rating-count">(58)</span></div>
+        <p class="product-desc">Heavyweight cotton, oversized streetwear cut.</p>
+        <p class="price">Rs. 949</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Dark Hero Oversized Tee" data-price="949">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Dark Hero Oversized Tee" data-price="949">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1685883518316-355533810d68?w=500&auto=format&fit=crop&q=60" alt="Manga Print Oversized Tee">
+        </div>
+        <h3 class="product-name">Manga Panel Oversized Tee</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.9</span><span class="rating-count">(75)</span></div>
+        <p class="product-desc">Relaxed oversized fit, manga-inspired print.</p>
+        <p class="price">Rs. 899</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Manga Panel Oversized Tee" data-price="899">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Manga Panel Oversized Tee" data-price="899">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <div class="product-img">
+          <span class="badge badge-limited">Limited Stock</span>
+          <img src="https://images.unsplash.com/photo-1602832339346-f7501f06e09a?w=500&auto=format&fit=crop&q=60" alt="Retro Anime Oversized Tee">
+        </div>
+        <h3 class="product-name">Retro Anime Streetwear Tee</h3>
+        <div class="rating"><span class="stars">★★★★✬</span><span class="rating-value">4.5</span><span class="rating-count">(92)</span></div>
+        <p class="product-desc">Vintage-wash oversized tee, retro graphic art.</p>
+        <p class="price">Rs. 949</p>
+        <div class="card-actions">
+          <button class="btn btn-primary btn-add-cart" data-name="Retro Anime Streetwear Tee" data-price="949">Add to Cart</button>
+          <button class="btn btn-secondary btn-buy-now" data-name="Retro Anime Streetwear Tee" data-price="949">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= OFFERS / HIGHLIGHTS ================= -->
+  <section id="deals" class="offers">
+    <div class="offer">Free Shipping - On orders over Rs. 999</div>
+    <div class="offer">Secure Payment - 100% protected</div>
+    <div class="offer">Easy Returns - 30-day window</div>
+    <div class="offer">24/7 Support - We're here to help</div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <h2 class="section-title">About StoreHub</h2>
+    <p>StoreHub is a one-stop online store for footwear, tech and everyday essentials, priced to be fair.</p>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="footer-links">
+      <a href="#products">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+    </div>
+    <div class="footer-contact">
+      <p>Email: valandjaydeep89@gmail.com</p>
+      <p>Phone: +91 9016678466</p>
+    </div>
+    <p>&copy; 2026 StoreHub. All rights reserved.</p>
+  </footer>
+
+  <!-- ================= CART MODAL ================= -->
+  <div class="modal-overlay hidden" id="cart-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Your Cart</h3>
+        <button class="modal-close" data-close="cart-modal">&times;</button>
+      </div>
+      <div id="cart-items"><p class="cart-empty">Your cart is empty.</p></div>
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cart-total-amount">Rs. 0</span>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkout-btn" disabled>Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- ================= CHECKOUT MODAL ================= -->
+  <div class="modal-overlay hidden" id="checkout-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Delivery Details</h3>
+        <button class="modal-close" data-close="checkout-modal">&times;</button>
+      </div>
+      <form id="checkout-form">
+        <div class="form-group">
+          <label for="cust-name">Full Name *</label>
+          <input type="text" id="cust-name" required>
+        </div>
+        <div class="form-group">
+          <label for="cust-phone">Phone Number *</label>
+          <input type="tel" id="cust-phone" required>
+        </div>
+        <div class="form-group">
+          <label for="cust-address">Delivery Address *</label>
+          <textarea id="cust-address" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="cust-notes">Notes (optional)</label>
+          <textarea id="cust-notes" placeholder="Any special instructions..."></textarea>
+        </div>
+
+        <div class="checkout-actions">
+          <button type="button" class="btn btn-whatsapp" id="order-whatsapp-btn">
+            Send Order on WhatsApp
+          </button>
+          <button type="button" class="btn btn-email" id="order-email-btn">
+            Send Order via Email
+          </button>
+        </div>
+        <p class="form-hint">Fill in your details above, then choose how you'd like to send your order.</p>
+        <span class="back-link" data-back="cart-modal">&larr; Back to cart</span>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // ---------------------------------------------------------
+    // STORE CONFIG — update these to your real contact details
+    // ---------------------------------------------------------
+    const STORE_WHATSAPP = "919016678466";           // country code + number, no + or spaces
+    const STORE_EMAIL    = "valandjaydeep89@gmail.com";
+
+    // ---------------------------------------------------------
+    // CART STATE
+    // ---------------------------------------------------------
+    let cart = [];
+
+    const cartCountEl   = document.getElementById('cart-count');
+    const cartItemsEl    = document.getElementById('cart-items');
+    const cartTotalEl    = document.getElementById('cart-total-amount');
+    const checkoutBtn    = document.getElementById('checkout-btn');
+    const toastEl        = document.getElementById('toast');
+
+    function showToast(msg){
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      setTimeout(() => toastEl.classList.remove('show'), 1800);
+    }
+
+    function addToCart(name, price){
+      const existing = cart.find(item => item.name === name);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ name, price, qty: 1 });
+      }
+      renderCart();
+      showToast(name + " added to cart");
+    }
+
+    function changeQty(name, delta){
+      const item = cart.find(i => i.name === name);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(i => i.name !== name);
+      }
+      renderCart();
+    }
+
+    function removeItem(name){
+      cart = cart.filter(i => i.name !== name);
+      renderCart();
+    }
+
+    function cartTotal(){
+      return cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+    }
+
+    function renderCart(){
+      const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
+      cartCountEl.textContent = totalItems;
+      cartCountEl.classList.remove('bump');
+      void cartCountEl.offsetWidth; // restart animation
+      cartCountEl.classList.add('bump');
+
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = '<p class="cart-empty">Your cart is empty.</p>';
+        checkoutBtn.disabled = true;
+      } else {
+        cartItemsEl.innerHTML = cart.map(item => `
+          <div class="cart-item">
+            <div class="cart-item-info">
+              <div class="cart-item-name">${item.name}</div>
+              <div class="cart-item-price">Rs. ${item.price} x ${item.qty}</div>
+            </div>
+            <div class="qty-controls">
+              <button class="qty-btn" data-action="dec" data-name="${item.name}">-</button>
+              <span>${item.qty}</span>
+              <button class="qty-btn" data-action="inc" data-name="${item.name}">+</button>
+            </div>
+            <button class="cart-remove" data-action="remove" data-name="${item.name}">&times;</button>
+          </div>
+        `).join('');
+        checkoutBtn.disabled = false;
+      }
+      cartTotalEl.textContent = "Rs. " + cartTotal();
+    }
+
+    // Add to cart buttons
+    document.querySelectorAll('.btn-add-cart').forEach(btn => {
+      btn.addEventListener('click', () => {
+        addToCart(btn.dataset.name, parseFloat(btn.dataset.price));
+      });
+    });
+
+    // Buy Now buttons — add to cart and jump straight to checkout
+    document.querySelectorAll('.btn-buy-now').forEach(btn => {
+      btn.addEventListener('click', () => {
+        addToCart(btn.dataset.name, parseFloat(btn.dataset.price));
+        openModal(checkoutModal);
+      });
+    });
+
+    // Cart item qty / remove buttons (event delegation)
+    cartItemsEl.addEventListener('click', (e) => {
+      const target = e.target;
+      const name = target.dataset.name;
+      if (!name) return;
+      if (target.dataset.action === 'inc') changeQty(name, 1);
+      if (target.dataset.action === 'dec') changeQty(name, -1);
+      if (target.dataset.action === 'remove') removeItem(name);
+    });
+
+    // ---------------------------------------------------------
+    // MODAL OPEN / CLOSE
+    // ---------------------------------------------------------
+    const cartModal     = document.getElementById('cart-modal');
+    const checkoutModal = document.getElementById('checkout-modal');
+
+    function openModal(modal){ modal.classList.remove('hidden'); }
+    function closeModal(modal){ modal.classList.add('hidden'); }
+
+    document.getElementById('open-cart-btn').addEventListener('click', () => openModal(cartModal));
+
+    document.querySelectorAll('[data-close]').forEach(btn => {
+      btn.addEventListener('click', () => closeModal(document.getElementById(btn.dataset.close)));
+    });
+
+    document.querySelectorAll('.modal-overlay').forEach(overlay => {
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) closeModal(overlay);
+      });
+    });
+
+    document.getElementById('checkout-btn').addEventListener('click', () => {
+      closeModal(cartModal);
+      openModal(checkoutModal);
+    });
+
+    document.querySelector('[data-back="cart-modal"]').addEventListener('click', () => {
+      closeModal(checkoutModal);
+      openModal(cartModal);
+    });
+
+    // ---------------------------------------------------------
+    // BUILD ORDER SUMMARY TEXT
+    // ---------------------------------------------------------
+    function buildOrderSummary(){
+      const name    = document.getElementById('cust-name').value.trim();
+      const phone   = document.getElementById('cust-phone').value.trim();
+      const address = document.getElementById('cust-address').value.trim();
+      const notes   = document.getElementById('cust-notes').value.trim();
+
+      if (!name || !phone || !address) {
+        return null;
+      }
+
+      let msg = "New Order - StoreHub\n\n";
+      msg += "Items:\n";
+      cart.forEach(item => {
+        msg += `- ${item.name} x${item.qty} = Rs. ${item.price * item.qty}\n`;
+      });
+      msg += `\nTotal: Rs. ${cartTotal()}\n\n`;
+      msg += `Customer Details:\n`;
+      msg += `Name: ${name}\n`;
+      msg += `Phone: ${phone}\n`;
+      msg += `Address: ${address}\n`;
+      if (notes) msg += `Notes: ${notes}\n`;
+
+      return msg;
+    }
+
+    document.getElementById('order-whatsapp-btn').addEventListener('click', () => {
+      const summary = buildOrderSummary();
+      if (!summary) {
+        showToast("Please fill Name, Phone and Address");
+        return;
+      }
+      const url = `https://wa.me/${STORE_WHATSAPP}?text=${encodeURIComponent(summary)}`;
+      window.open(url, '_blank');
+    });
+
+    document.getElementById('order-email-btn').addEventListener('click', () => {
+      const summary = buildOrderSummary();
+      if (!summary) {
+        showToast("Please fill Name, Phone and Address");
+        return;
+      }
+      const subject = encodeURIComponent("New Order - StoreHub");
+      const body = encodeURIComponent(summary);
+      window.location.href = `mailto:${STORE_EMAIL}?subject=${subject}&body=${body}`;
+    });
+
+    renderCart();
+
+    // ---------------------------------------------------------
+    // SCROLL-REVEAL ANIMATIONS
+    // ---------------------------------------------------------
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('in-view'), (i % 6) * 60);
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // ---------------------------------------------------------
+    // MOBILE MENU TOGGLE
+    // ---------------------------------------------------------
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks    = document.getElementById('nav-links');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.classList.toggle('active', isOpen);
+      menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    // Close mobile menu after a nav link is tapped
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuToggle.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+
+</body>
+</html>
